@@ -1,0 +1,6 @@
+# 内部设计稿，不公开
+docs/
+
+# OS / editor
+.DS_Store
+*.swp
